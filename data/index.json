@@ -1,8 +1,19 @@
 {
- "generatedUtc": "2026-11-01T04:12:00Z",
- "asof": "2026-11-01",
- "current": "2026-11-01",
+ "generatedUtc": "2026-12-01T03:19:45Z",
+ "asof": "2026-12-01",
+ "current": "2026-12-01",
  "runs": [
+  {
+   "id": "2026-12-01",
+   "label": "Dec 2026 · run 01-12",
+   "score": 62,
+   "pillars": {
+    "redundancy": 14,
+    "crossPollination": 16,
+    "actionability": 16,
+    "architecture": 16
+   }
+  },
   {
    "id": "2026-11-01",
    "label": "Nov 2026 · run 01-11",
@@ -50,5 +61,5 @@
  ],
  "pages": "https://ttrng3.github.io/Omni-Audit/",
  "repo": "https://github.com/ttrng3/Omni-Audit",
- "sourceModifiedTime": "2026-11-01T04:08:36Z"
+ "sourceModifiedTime": "2026-12-01T03:19:45Z"
 }
